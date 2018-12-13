@@ -35,3 +35,15 @@
     * Souls (what kind?)
   * Hardmode equivalent of Aura
   * Create graphics
+* Lightning Storm event
+  * New NPC's
+    * Aura/Armored Aura?
+    * Maybe technology-related enemies?
+  * Lightning can strike ground near player
+    * It descends just slow enough for the player to be able to get out of the way?
+  * Boss??
+* Hardmode meteor -- ~~Comet~~ Star
+  * When you mine the block, you get Starfire Essence
+    * Used for ???
+  * NPC's spawn
+    * ???
